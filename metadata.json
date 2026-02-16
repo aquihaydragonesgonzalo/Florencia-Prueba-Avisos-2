@@ -1,0 +1,8 @@
+{
+  "name": "Florencia PRUEBA AVISOS 2",
+  "description": "A PWA guide for the Florence 2026 shore excursion from Livorno, featuring itinerary tracking, budget management, and offline-capable maps.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
