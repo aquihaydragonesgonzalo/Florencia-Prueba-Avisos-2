@@ -90,7 +90,7 @@ export const INITIAL_ITINERARY: ItineraryItem[] = [
     "endLocationName": "Piazza Municipio",
     "coords": { "lat": 43.552781, "lng": 10.301390 },
     "endCoords": { "lat": 43.551830, "lng": 10.308314 },
-    "description": "Del muelle a la Piazza del Municipio. Servicio de lanzadera que conecta el barco con el centro de la ciudad.",
+    "description": "Del muelle a Piazza del Municipio. Servicio de lanzadera que conecta el barco con el centro de la ciudad.",
     "keyDetails": "Traslado del barco al centro de Livorno.",
     "priceEUR": 7,
     "type": "transport",
